@@ -1,6 +1,5 @@
 # Environment
 .env
-.venv
 *.env
 !.env.example
 
@@ -13,7 +12,6 @@ venv/
 .pytest_cache/
 
 # Output artifacts
-output/
 *.pptx
 # ...but keep the deliverable demo decks and example inputs
 !demos/**/*.pptx
