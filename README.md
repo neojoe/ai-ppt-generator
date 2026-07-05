@@ -124,6 +124,5 @@ python scripts/pptx_to_png.py output/python.pptx output/preview
 
 ## 注意事项
 
-- **不要把真实 API Key 提交到仓库。** `.env` 已在 `.gitignore` 中忽略。
 - 幻灯片使用「微软雅黑」，在未安装该字体的系统上放映时会回退到系统默认中文字体。
 - GLM 免费档有并发/QPS 限制，批量生成时如遇 `429`（“访问量过大”），程序会自动退避重试；`quality` 档已串行化章节调用以避开该限制。
