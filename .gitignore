@@ -1,0 +1,32 @@
+# Environment
+.env
+.venv
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Output artifacts
+output/
+*.pptx
+# ...but keep the deliverable demo decks and example inputs
+!demos/**/*.pptx
+!examples/**/*.pptx
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / run metadata
+*.log
+runs/
